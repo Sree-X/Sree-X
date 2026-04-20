@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I’m Sreelekshmi 👋  
 
-<!--
-**Sree-X/Sree-X** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚗 Aspiring Automotive Design Technologist  
+💻 CSE Student  (1st year)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🖤 About Me  
+Computer Science Engineeiring student focused on Automotive UI/UX and Human-Machine Interaction (HMI).
+Passionate about cars not just for how they move or look, but for how they make people feel and the emotion behind them.
+I aim to design systems that make every driving experience intuitive, immersive, and meaningful!
+
+---
+
+## ⚙️ Skills & Tools  
+- Design & UX:
+  - UI/UX Design
+  - Wireframing & Prototyping
+  - Interaction & User Flow Design
+- Automotive & HMI
+  - Digital Cockpit & In-Car Interface Concepts
+  - Human-Machine Interaction (HMI)
+- Tools
+  - Figma (UI/UX & Prototyping)
+  - SolidWorks (Exploring)
+  - Blender (Exploring)
+- Programming
+  - Python
+  - JavaScript
+  - C++
+  - Git & GitHub
+
+---
+
+## 🚀 Core strengths:
+- User-centered thinking
+- Strong attention to detail
+- Design-oriented problem solving
+- Curiosity for automotive systems and interfaces
+- Ability to bridge design with technology
+- Systems thinking
+
+---
+
+## 🚀 Projects (coming soon)  
+Currently building projects focused on automotive UX, HMI, and in-car interface design.
