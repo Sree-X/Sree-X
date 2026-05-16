@@ -5,7 +5,7 @@
 
 ---
 
-## 🖤 About Me  
+## About Me  
 Computer Science Engineeiring student focused on Automotive UI/UX and Human-Machine Interaction (HMI).
 Passionate about cars not just for how they move or look, but for how they make people feel and the emotion behind them.
 I aim to design systems that make every driving experience intuitive, immersive, and meaningful!
